@@ -1,0 +1,502 @@
+.navbar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:90px;
+
+    background:#111111;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 80px;
+
+    z-index:9999;
+}
+.logo{
+
+    color:white;
+
+    font-size:50px;
+
+    font-family:Georgia, serif;
+
+    font-weight:normal;
+}
+html{
+
+    scroll-behavior:smooth;
+}
+section{
+
+    padding-top:100px;
+}
+
+
+
+
+
+
+/* Hide Radio Buttons */
+
+input[type="radio"]{
+
+    display:none;
+}
+
+/* Section */
+
+.testimonials{
+
+    padding:120px 80px;
+
+    background:#f4f4f4;
+
+    overflow:hidden;
+}
+
+.testimonials h2{
+
+    text-align:center;
+
+    font-size:60px;
+
+    margin-bottom:80px;
+
+    font-family:'Cormorant Garamond', serif;
+}
+
+/* Slider */
+
+.slider{
+
+    overflow:hidden;
+}
+
+/* Slides Wrapper */
+
+.slides{
+
+    display:flex;
+
+    width:200%;
+
+    transition:0.8s ease;
+}
+
+/* Each Slide */
+
+.slide{
+
+    width:50%;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:60px;
+}
+
+/* Client */
+
+.client h3{
+
+    font-size:28px;
+}
+
+.client span{
+
+    color:gray;
+}
+
+.client p{
+
+    margin-top:20px;
+
+    line-height:1.8;
+}
+
+/* Move Slides */
+
+#slide1:checked ~ .slider .slides{
+
+    transform:translateX(0%);
+}
+
+#slide2:checked ~ .slider .slides{
+
+    transform:translateX(-50%);
+}
+
+/* Dots */
+
+.dots{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:50px;
+
+    gap:15px;
+}
+
+.dot{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    background:#cfcfcf;
+
+    cursor:pointer;
+}
+
+/* Active Dot */
+
+#slide1:checked ~ .dots label[for="slide1"]{
+
+    background:#111;
+}
+
+#slide2:checked ~ .dots label[for="slide2"]{
+
+    background:#111;
+}
+
+
+
+
+/* ===================================
+   CONTACT SECTION
+=================================== */
+
+.contact-section{
+
+    background:#111111;
+
+    position:relative;
+
+    padding:120px 80px;
+}
+
+/* Main Container */
+
+.contact-container{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    position:relative;
+}
+
+/* Large Number */
+
+.section-number{
+
+    position:absolute;
+    top: -60px;
+    left:0;
+
+    font-size:180px;
+
+    font-weight:bold;
+
+    color:rgba(255,255,255,0.05);
+
+    z-index:1;
+}
+
+/* Heading */
+
+.contact-heading{
+
+    position:relative;
+
+    z-index:2;
+
+    color:white;
+
+    font-size:70px;
+
+    font-family:Georgia, serif;
+
+    margin-bottom:120px;
+}
+
+/* Top Section */
+
+.contact-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:100px;
+
+    margin-bottom:120px;
+}
+
+/* Description */
+
+.contact-description{
+
+    flex: 2;
+    margin-top: 60px;
+}
+
+.contact-description p{
+
+    color:#8d8d8d;
+
+    font-size:22px;
+
+    line-height:2;
+}
+
+
+.follow-section{
+
+    flex:1;
+}
+
+.follow-section h3{
+
+    color:white;
+
+    font-size:50px;
+
+    margin-bottom:30px;
+
+    font-family:Georgia, serif;
+}
+
+.follow-section ul{
+
+    list-style:none;
+}
+
+.follow-section li{
+
+    margin-bottom:15px;
+}
+
+.follow-section a{
+
+    text-decoration:none;
+
+    color:#8d8d8d;
+
+    font-size:22px;
+
+    transition:.3s;
+}
+
+.follow-section a:hover{
+
+    color:white;
+}
+
+/* Contact Details */
+
+.contact-details{
+
+    flex: 1;
+}
+
+.contact-details h3{
+
+    color:white;
+
+    font-size:50px;
+
+    margin-bottom:30px;
+
+    font-family:Georgia, serif;
+}
+
+.contact-details p{
+
+    color:#8d8d8d;
+
+    font-size:22px;
+
+    margin-bottom:15px;
+}
+
+/* Buttons */
+
+.button-wrapper{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:50px;
+
+    margin-bottom:100px;
+}
+
+/* Message Button */
+
+.message-btn{
+
+    width:50%;
+
+    background:#d9481f;
+
+    color:white;
+
+    text-decoration:none;
+
+    text-align:center;
+
+    padding:35px;
+
+    letter-spacing:4px;
+
+    font-weight: 900;
+
+    transition:.3s;
+}
+
+.message-btn:hover{
+
+    background:#ef5629;
+}
+
+/* CV Button */
+
+.cv-btn{
+
+    width:50%;
+
+    border:2px solid white;
+
+    color:white;
+
+    text-decoration:none;
+
+    text-align:center;
+
+    padding:35px;
+
+    letter-spacing:4px;
+
+    font-weight:bold;
+
+    transition:.200s;
+}
+
+.cv-btn:hover{
+
+    background:white;
+
+    color:black;
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+
+.footer{
+
+    border-top:1px solid #222;
+
+    padding-top:50px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+/* Icons */
+
+.footer-icons{
+
+    display:flex;
+
+    gap:20px;
+}
+
+.footer-icons a{
+
+    color:#8d8d8d;
+
+    font-size:24px;
+
+    transition:.3s;
+}
+
+.footer-icons a:hover{
+
+    color:white;
+}
+
+/* Footer Text */
+
+.footer-text{
+
+    text-align:center;
+}
+
+.footer-text p{
+
+    color:#666;
+
+    margin-bottom:10px;
+}
+
+.footer-text span{
+
+    color:white;
+}
+
+/* Back To Top Button */
+
+.back-top a{
+
+    width:55px;
+
+    height:55px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border:2px solid white;
+
+    border-radius:50%;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.back-top a:hover{
+
+    background:white;
+
+    color:black;
+}
+
+
